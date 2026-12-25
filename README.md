@@ -1,16 +1,17 @@
-# nike_redesign
+<img src=".github/banner.jpg" alt="Nike Redesign: the title on a 12 column grid, with the type sizes and colors of its theme" width="100%">
 
-An application for Nike Mobile Apps.
+# Nike Redesign
 
-## Getting Started
+A practice redesign of the Nike app in Flutter that starts where a redesign should: with the type and the colors. It's unofficial, and Nike has nothing to do with it.
 
-This project is a starting point for a Flutter application.
+**The theme**, in `lib/common/config/theme.dart`:
 
-A few resources to get you started if this is your first Flutter project:
+| Part | Values |
+|---|---|
+| Type sizes | 28, 24, 20, 16, 14, 12 |
+| Colors | `#000000`, `#F5F5F5`, `#FFFFFF`, and `#B00020` for errors |
+| Modes | A light theme, which the app uses, and a dark one that is ready to switch on |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+**The app** so far is a splash screen with the logo and a home screen that greets you by the name in `user.json`. Products and other screens aren't there yet.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Run it with `flutter pub get` and `flutter run`.
